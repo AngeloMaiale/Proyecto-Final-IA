@@ -1,0 +1,99 @@
+{
+  "exp_id": "exp1a_svm_rbf",
+  "model_name": "SVM (RBF) + 184 MFCC/Espectrales",
+  "train_time_sec": 32.25,
+  "infer_ms_per_clip": 0.513,
+  "n_trainable_params": null,
+  "metrics": {
+    "acc_mean": 0.514,
+    "acc_std": 0.041780677352096625,
+    "macro_f1_mean": 0.49699477760300753,
+    "macro_f1_std": 0.043091300410205084,
+    "macro_cat_acc_mean": 0.6515,
+    "macro_cat_acc_std": 0.028040149785619882,
+    "global_accuracy": 0.514,
+    "global_macro_f1": 0.5049129578779755,
+    "n_errors": 972,
+    "intra_macro_errors": 275,
+    "intra_macro_error_rate": 0.2829218106995885,
+    "top5_mean": 0.8295,
+    "top5_std": 0.0188248505970167
+  },
+  "folds": [
+    {
+      "fold": 1,
+      "accuracy": 0.475,
+      "macro_f1": 0.46176361914659125,
+      "macro_cat_accuracy": 0.6475,
+      "top5_accuracy": 0.8275
+    },
+    {
+      "fold": 2,
+      "accuracy": 0.51,
+      "macro_f1": 0.49050875027217733,
+      "macro_cat_accuracy": 0.645,
+      "top5_accuracy": 0.8325
+    },
+    {
+      "fold": 3,
+      "accuracy": 0.5025,
+      "macro_f1": 0.4833339965190281,
+      "macro_cat_accuracy": 0.635,
+      "top5_accuracy": 0.825
+    },
+    {
+      "fold": 4,
+      "accuracy": 0.585,
+      "macro_f1": 0.5717165212182711,
+      "macro_cat_accuracy": 0.7,
+      "top5_accuracy": 0.8575
+    },
+    {
+      "fold": 5,
+      "accuracy": 0.4975,
+      "macro_f1": 0.4776510008589696,
+      "macro_cat_accuracy": 0.63,
+      "top5_accuracy": 0.805
+    }
+  ],
+  "extra": {
+    "selected_params_per_fold": [
+      {
+        "test_fold": 1,
+        "val_fold": 2,
+        "C": 10.0,
+        "gamma": 0.002,
+        "val_macro_f1": 0.49
+      },
+      {
+        "test_fold": 2,
+        "val_fold": 3,
+        "C": 10.0,
+        "gamma": 0.002,
+        "val_macro_f1": 0.5177
+      },
+      {
+        "test_fold": 3,
+        "val_fold": 4,
+        "C": 10.0,
+        "gamma": 0.005,
+        "val_macro_f1": 0.5607
+      },
+      {
+        "test_fold": 4,
+        "val_fold": 5,
+        "C": 10.0,
+        "gamma": 0.002,
+        "val_macro_f1": 0.4656
+      },
+      {
+        "test_fold": 5,
+        "val_fold": 1,
+        "C": 10.0,
+        "gamma": 0.002,
+        "val_macro_f1": 0.4626
+      }
+    ],
+    "n_features": 184
+  }
+}

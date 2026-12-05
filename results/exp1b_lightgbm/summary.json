@@ -1,0 +1,69 @@
+{
+  "exp_id": "exp1b_lightgbm",
+  "model_name": "LightGBM + 184 MFCC/Espectrales",
+  "train_time_sec": 73.16,
+  "infer_ms_per_clip": 0.318,
+  "n_trainable_params": null,
+  "metrics": {
+    "acc_mean": 0.5405,
+    "acc_std": 0.024584039537879077,
+    "macro_f1_mean": 0.5232115928360537,
+    "macro_f1_std": 0.0266723775004792,
+    "macro_cat_acc_mean": 0.6825,
+    "macro_cat_acc_std": 0.024999999999999984,
+    "global_accuracy": 0.5405,
+    "global_macro_f1": 0.5299117256752437,
+    "n_errors": 919,
+    "intra_macro_errors": 284,
+    "intra_macro_error_rate": 0.30903155603917304,
+    "top5_mean": 0.844,
+    "top5_std": 0.007623975340988482
+  },
+  "folds": [
+    {
+      "fold": 1,
+      "accuracy": 0.55,
+      "macro_f1": 0.5421271520988844,
+      "macro_cat_accuracy": 0.7075,
+      "top5_accuracy": 0.8575
+    },
+    {
+      "fold": 2,
+      "accuracy": 0.5325,
+      "macro_f1": 0.5096851346108312,
+      "macro_cat_accuracy": 0.685,
+      "top5_accuracy": 0.84
+    },
+    {
+      "fold": 3,
+      "accuracy": 0.55,
+      "macro_f1": 0.536121634740426,
+      "macro_cat_accuracy": 0.665,
+      "top5_accuracy": 0.8425
+    },
+    {
+      "fold": 4,
+      "accuracy": 0.5675,
+      "macro_f1": 0.5454531103362171,
+      "macro_cat_accuracy": 0.705,
+      "top5_accuracy": 0.84
+    },
+    {
+      "fold": 5,
+      "accuracy": 0.5025,
+      "macro_f1": 0.4826709323939099,
+      "macro_cat_accuracy": 0.65,
+      "top5_accuracy": 0.84
+    }
+  ],
+  "extra": {
+    "best_iterations_per_fold": [
+      698,
+      699,
+      700,
+      591,
+      700
+    ],
+    "n_features": 184
+  }
+}
