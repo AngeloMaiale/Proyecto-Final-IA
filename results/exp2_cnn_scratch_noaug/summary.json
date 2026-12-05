@@ -1,0 +1,87 @@
+{
+  "exp_id": "exp2_cnn_scratch_noaug",
+  "model_name": "CNN 2D desde cero (Sin Aug)",
+  "train_time_sec": 1116.9,
+  "infer_ms_per_clip": 0.808,
+  "n_trainable_params": 1198290,
+  "metrics": {
+    "acc_mean": 0.7705,
+    "acc_std": 0.015247950681976919,
+    "macro_f1_mean": 0.7623626290312788,
+    "macro_f1_std": 0.020343616018146014,
+    "macro_cat_acc_mean": 0.8530000000000001,
+    "macro_cat_acc_std": 0.022318714120665672,
+    "global_accuracy": 0.7705,
+    "global_macro_f1": 0.7659740867602355,
+    "n_errors": 459,
+    "intra_macro_errors": 165,
+    "intra_macro_error_rate": 0.35947712418300654,
+    "top5_mean": 0.966,
+    "top5_std": 0.014641550464346328
+  },
+  "folds": [
+    {
+      "fold": 1,
+      "accuracy": 0.7825,
+      "macro_f1": 0.7762618685064505,
+      "macro_cat_accuracy": 0.875,
+      "top5_accuracy": 0.9725
+    },
+    {
+      "fold": 2,
+      "accuracy": 0.7575,
+      "macro_f1": 0.7453222192324358,
+      "macro_cat_accuracy": 0.8475,
+      "top5_accuracy": 0.9525
+    },
+    {
+      "fold": 3,
+      "accuracy": 0.7875,
+      "macro_f1": 0.785779174311278,
+      "macro_cat_accuracy": 0.8725,
+      "top5_accuracy": 0.97
+    },
+    {
+      "fold": 4,
+      "accuracy": 0.7725,
+      "macro_f1": 0.7666818848506155,
+      "macro_cat_accuracy": 0.85,
+      "top5_accuracy": 0.985
+    },
+    {
+      "fold": 5,
+      "accuracy": 0.7525,
+      "macro_f1": 0.7377679982556142,
+      "macro_cat_accuracy": 0.82,
+      "top5_accuracy": 0.95
+    }
+  ],
+  "extra": {
+    "n_total_params": 1198290,
+    "best_epochs_per_fold": [
+      59,
+      59,
+      65,
+      62,
+      55
+    ],
+    "peak_vram_mb": 734.3,
+    "config": {
+      "exp_id": "exp2_cnn_scratch_noaug",
+      "model_name": "CNN 2D desde cero (Sin Aug)",
+      "epochs": 70,
+      "batch_size": 32,
+      "lr": 0.001,
+      "lr_backbone": null,
+      "weight_decay": 0.01,
+      "label_smoothing": 0.05,
+      "patience": 18,
+      "use_wave_aug": false,
+      "use_spec_aug": false,
+      "mixup_alpha": 0.0,
+      "mixup_p": 0.5,
+      "n_channels": 1,
+      "seed": 42
+    }
+  }
+}
