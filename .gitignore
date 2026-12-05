@@ -1,0 +1,44 @@
+# Entornos virtuales y caches de Python
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Datasets pesados y archivos de audio (NO subir a GitHub según final.pdf)
+data/
+*.wav
+*.flac
+*.mp3
+*.ogg
+*.m4a
+*.zip
+*.tar.gz
+
+# Checkpoints y artefactos de entrenamiento pesados
+checkpoints/
+outputs/
+results/models/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+
+# Caches de HuggingFace / Torch / Numba
+.cache/
+wandb/
+mlruns/
+
+# Sistema operativo e IDE
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
