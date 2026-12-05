@@ -1,0 +1,74 @@
+{
+  "exp_id": "exp5b_ast_lora",
+  "model_name": "AST AudioSet + LoRA (r=8)",
+  "train_time_sec": 3695.42,
+  "infer_ms_per_clip": 24.032,
+  "n_trainable_params": 334898,
+  "metrics": {
+    "acc_mean": 0.9435,
+    "acc_std": 0.014208272238382825,
+    "macro_f1_mean": 0.9419805453920006,
+    "macro_f1_std": 0.014906947810944463,
+    "macro_cat_acc_mean": 0.969,
+    "macro_cat_acc_std": 0.011937336386313332,
+    "global_accuracy": 0.9435,
+    "global_macro_f1": 0.9429992107505576,
+    "n_errors": 113,
+    "intra_macro_errors": 51,
+    "intra_macro_error_rate": 0.45132743362831856,
+    "top5_mean": 0.998,
+    "top5_std": 0.001118033988749871
+  },
+  "folds": [
+    {
+      "fold": 1,
+      "accuracy": 0.935,
+      "macro_f1": 0.9325400870199633,
+      "macro_cat_accuracy": 0.97,
+      "top5_accuracy": 0.9975
+    },
+    {
+      "fold": 2,
+      "accuracy": 0.9675,
+      "macro_f1": 0.9668990878402642,
+      "macro_cat_accuracy": 0.9825,
+      "top5_accuracy": 0.9975
+    },
+    {
+      "fold": 3,
+      "accuracy": 0.945,
+      "macro_f1": 0.9447638175378114,
+      "macro_cat_accuracy": 0.9775,
+      "top5_accuracy": 0.9975
+    },
+    {
+      "fold": 4,
+      "accuracy": 0.9325,
+      "macro_f1": 0.9313789507705915,
+      "macro_cat_accuracy": 0.9625,
+      "top5_accuracy": 1.0
+    },
+    {
+      "fold": 5,
+      "accuracy": 0.9375,
+      "macro_f1": 0.934320783791372,
+      "macro_cat_accuracy": 0.9525,
+      "top5_accuracy": 0.9975
+    }
+  ],
+  "extra": {
+    "n_total_params": 86562148,
+    "trainable_pct": 0.387,
+    "lora_r": 8,
+    "lora_alpha": 16,
+    "best_epochs_per_fold": [
+      7,
+      5,
+      5,
+      5,
+      7
+    ],
+    "peak_vram_mb": 3207.1,
+    "model_name_hf": "MIT/ast-finetuned-audioset-10-10-0.4593"
+  }
+}

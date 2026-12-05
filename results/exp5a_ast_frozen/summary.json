@@ -1,0 +1,70 @@
+{
+  "exp_id": "exp5a_ast_frozen",
+  "model_name": "AST AudioSet (Congelado / Linear Probe)",
+  "train_time_sec": 10.93,
+  "infer_ms_per_clip": 21.264,
+  "n_trainable_params": 39986,
+  "metrics": {
+    "acc_mean": 0.9455,
+    "acc_std": 0.01279648389206972,
+    "macro_f1_mean": 0.9440482589993426,
+    "macro_f1_std": 0.013864860846878546,
+    "macro_cat_acc_mean": 0.9674999999999999,
+    "macro_cat_acc_std": 0.0131101106021269,
+    "global_accuracy": 0.9455,
+    "global_macro_f1": 0.9448043688212117,
+    "n_errors": 109,
+    "intra_macro_errors": 44,
+    "intra_macro_error_rate": 0.4036697247706422,
+    "top5_mean": 0.9960000000000001,
+    "top5_std": 0.0037914377220257893
+  },
+  "folds": [
+    {
+      "fold": 1,
+      "accuracy": 0.94,
+      "macro_f1": 0.9376955756661638,
+      "macro_cat_accuracy": 0.965,
+      "top5_accuracy": 0.99
+    },
+    {
+      "fold": 2,
+      "accuracy": 0.96,
+      "macro_f1": 0.9590842585347228,
+      "macro_cat_accuracy": 0.975,
+      "top5_accuracy": 0.9975
+    },
+    {
+      "fold": 3,
+      "accuracy": 0.94,
+      "macro_f1": 0.9379488784349465,
+      "macro_cat_accuracy": 0.9675,
+      "top5_accuracy": 0.9975
+    },
+    {
+      "fold": 4,
+      "accuracy": 0.9575,
+      "macro_f1": 0.9579542975084772,
+      "macro_cat_accuracy": 0.9825,
+      "top5_accuracy": 1.0
+    },
+    {
+      "fold": 5,
+      "accuracy": 0.93,
+      "macro_f1": 0.9275582848524024,
+      "macro_cat_accuracy": 0.9475,
+      "top5_accuracy": 0.995
+    }
+  ],
+  "extra": {
+    "n_total_params": 86227250,
+    "best_epochs_per_fold": [
+      16,
+      14,
+      6,
+      34,
+      20
+    ],
+    "model_name_hf": "MIT/ast-finetuned-audioset-10-10-0.4593"
+  }
+}
