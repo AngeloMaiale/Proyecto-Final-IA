@@ -33,7 +33,8 @@ matplotlib>=3.9.0
 seaborn>=0.13.2
 tqdm>=4.66.0
 
-# Notebooks
+# Notebooks y pruebas
 jupyter>=1.1.0
 ipykernel>=6.29.0
 nbconvert>=7.16.0
+pytest>=8.0.0
